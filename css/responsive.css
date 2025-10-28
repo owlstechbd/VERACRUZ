@@ -1,0 +1,147 @@
+@media  screen and (max-width: 1400px){
+   .container {
+    max-width: 85% !important;
+}
+.hero-content{
+    width: 80%;
+}
+.center-title{
+    width: 70%;
+}
+.planing-left {
+    width: 99%;
+}
+.contact ul li a {
+    text-decoration: none;
+    color: #FFF;
+    margin-top: 20px;
+    font-size: 16px;
+}
+}
+
+@media  screen and (max-width: 991px){
+    h1 {
+    font-size: 40px;
+}
+.hero-content {
+        width: 100%;
+    }
+       .container {
+    max-width: 90% !important;
+}
+.about-content{
+    margin-top: 30px;
+}
+.center-title {
+        width: 100%;
+    }
+    .why-conteiner{
+        flex-wrap: wrap;
+    }
+    .why-left{
+        width: 100%;
+    }
+    .why-right{
+        display: none;
+        width: 100%;
+        margin-left: 0;
+    }
+    .planing-main{
+        text-align: center;
+        flex-wrap: wrap;
+    }
+    .planing-left p{
+        width: 100%;
+        margin-bottom: 50px;
+    }
+    .planing-right{
+        text-align: center;
+        width: 100%;
+    }
+    h4 {
+    font-size: 23px;
+}
+}
+
+@media  screen and (max-width: 600px){
+    h1{
+        font-size: 28px;
+    }
+        .container {
+        max-width: 95% !important;
+    }
+    .hero-content p {
+    color: #fff;
+    margin-top: 19px;
+    margin-bottom: 37px;
+}
+.section-padding{
+    padding: 60px 0;
+}
+h2 {
+    font-size: 23px;
+}
+.why-left{
+    padding: 30px 15px;
+}
+.heading-title{
+    text-align: center;
+}
+.heading-title p{
+    padding: 5px 20px;
+}
+.why-left h2{
+    text-align: center;
+}
+.why-left ul li img {
+    width: 25px;
+    margin-right: 8px;
+}
+.planing{
+    padding: 30px 30px 50px;
+}
+.planing-left h2 {
+    font-size: 25px;
+}
+.resources{
+    padding-left: 0;
+}
+.contact{
+    margin-top: 30px;
+}
+.page-title-content {
+    width: 100%;
+    text-align: center;
+}
+h3 {
+    font-size: 20px;
+}
+.page-title p{
+    font-size: 14px;
+}
+.mission{
+    flex-direction: column;
+}
+.mession-content{
+    width: 100%;
+    padding: 30px;
+}
+.mession-image{
+    width: 100%;
+}
+section.mission.mar-bottom-200{
+
+    flex-direction: column-reverse!important;
+}
+.rev-flex{
+    flex-direction: column-reverse;
+}
+.app-img{
+    width: 100%;
+}
+.nav-item{
+    padding-top: 5px;
+    padding-left: 0!important;
+    padding-bottom: 25px;
+}
+}
